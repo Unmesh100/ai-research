@@ -51,6 +51,7 @@
 ## Core Architecture
 
 - [Attention Is All You Need](https://github.com/user-attachments/files/25200395/Attention.Is.All.You.Need.pdf)
+- [ATTENTION RESIDUALS](https://github.com/user-attachments/files/26168299/ATTENTION.RESIDUALS.pdf)
 - [FlashAttention- Fast and Memory-Efficient Exact Attention with IO-Awareness](https://github.com/user-attachments/files/25200404/FlashAttention-.Fast.and.Memory-Efficient.Exact.Attention.with.IO-Awareness.pdf)
 - [Fast Transformer Decoding- One Write-Head is All You Need](https://github.com/user-attachments/files/25200413/Fast.Transformer.Decoding-.One.Write-Head.is.All.You.Need.pdf)
 - [GQA- Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints](https://github.com/user-attachments/files/25200443/GQA-.Training.Generalized.Multi-Query.Transformer.Models.from.Multi-Head.Checkpoints.pdf)
@@ -60,9 +61,11 @@
 
 ## Mixture of Experts
 
+- [MAMBA-3- IMPROVED SEQUENCE MODELING USING STATE SPACE PRINCIPLES](https://github.com/user-attachments/files/26168300/MAMBA-3-.IMPROVED.SEQUENCE.MODELING.USING.STATE.SPACE.PRINCIPLES.pdf)
 - [OUTRAGEOUSLY LARGE NEURAL NETWORKS- THE SPARSELY-GATED MIXTURE-OF-EXPERTS LAYER](https://github.com/user-attachments/files/25200544/OUTRAGEOUSLY.LARGE.NEURAL.NETWORKS-.THE.SPARSELY-GATED.MIXTURE-OF-EXPERTS.LAYER.pdf)
 - [GShard- Scaling Giant Models with Conditional Computation and Automatic Sharding](https://github.com/user-attachments/files/25200575/GShard-.Scaling.Giant.Models.with.Conditional.Computation.and.Automatic.Sharding.pdf)
 - [Switch Transformers- Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://github.com/user-attachments/files/25200620/Switch.Transformers-.Scaling.to.Trillion.Parameter.Models.with.Simple.and.Efficient.Sparsity.pdf)
+
 
 
 ## RLHF
